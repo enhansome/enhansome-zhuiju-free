@@ -25,7 +25,7 @@
   <!-- resource-count:start -->
 <a href="resources/resources.json"><img src="https://img.shields.io/badge/已收录-130_个资源-00A98F?style=flat-square" alt="已收录 130 个资源" height="24"></a>
 <!-- resource-count:end -->
-  <a href="https://github.com/laoma528/awesome-zhuiju-free/actions/workflows/check-availability.yml"><img src="https://img.shields.io/badge/检测时间-2026--11--27-00B4D8?style=flat-square" alt="检测时间 2026-11-27" height="24"></a>
+  <a href="https://github.com/laoma528/awesome-zhuiju-free/actions/workflows/check-availability.yml"><img src="https://img.shields.io/badge/检测时间-2026--11--28-00B4D8?style=flat-square" alt="检测时间 2026-11-28" height="24"></a>
   <a href="https://github.com/laoma528/awesome-zhuiju-free/stargazers"><img src="https://img.shields.io/github/stars/laoma528/awesome-zhuiju-free?style=flat-square&label=Stars&color=F7B801" alt="GitHub Stars" height="24"></a>
   <a href="https://github.com/laoma528/awesome-zhuiju-free/forks"><img src="https://img.shields.io/github/forks/laoma528/awesome-zhuiju-free?style=flat-square&label=Forks&color=38BDF8" alt="GitHub Forks" height="24"></a>
   <a href="https://creativecommons.org/licenses/by/4.0/"><img src="https://img.shields.io/badge/许可证-CC_BY_4.0-6F42C1?style=flat-square" alt="许可证 CC BY 4.0" height="24"></a>
@@ -45,7 +45,7 @@
   <a href="https://trendshift.io/repositories/79445?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-79445" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/79445/daily" alt="laoma528%2Fawesome-zhuiju-free | Trendshift" width="250" height="55"></a>
 </p>
 
-**[查看资源](#精选资源)** · **[提交资源](https://github.com/laoma528/awesome-zhuiju-free/issues/new?template=resource.yml) ⭐ 16,755 | 🐛 21 | 🌐 JavaScript | 📅 2026-11-28** · **[报告失效](https://github.com/laoma528/awesome-zhuiju-free/issues/new?template=broken-link.yml) ⭐ 16,755 | 🐛 21 | 🌐 JavaScript | 📅 2026-11-28**
+**[查看资源](#精选资源)** · **[提交资源](https://github.com/laoma528/awesome-zhuiju-free/issues/new?template=resource.yml) ⭐ 16,874 | 🐛 21 | 🌐 JavaScript | 📅 2026-11-28** · **[报告失效](https://github.com/laoma528/awesome-zhuiju-free/issues/new?template=broken-link.yml) ⭐ 16,874 | 🐛 21 | 🌐 JavaScript | 📅 2026-11-28**
 
 觉得有用？点个 ⭐ Star 支持一下，帮助更多追剧党发现这里。
 
@@ -94,7 +94,7 @@
 
 状态只判断主页是否响应，不替代完整体验评价。完整检测结果见 [`reports/availability.json`](reports/availability.json)。
 
-检测任务每天北京时间 09:00 左右运行；新增或修改资源后也会自动运行。你也可以在 [Check availability](https://github.com/laoma528/awesome-zhuiju-free/actions/workflows/check-availability.yml) ⭐ 16,755 | 🐛 21 | 🌐 JavaScript | 📅 2026-11-28 页面手动触发。
+检测任务每天北京时间 09:00 左右运行；新增或修改资源后也会自动运行。你也可以在 [Check availability](https://github.com/laoma528/awesome-zhuiju-free/actions/workflows/check-availability.yml) ⭐ 16,874 | 🐛 21 | 🌐 JavaScript | 📅 2026-11-28 页面手动触发。
 
 </details>
 
@@ -124,7 +124,7 @@
 | [SA视频](https://www.lsjys11.com/)          | 最新电影电视剧动漫综艺（可访问）                                           | 🌟⁠🌟⁠🌟⁠🌟⁠🌟 |               <!-- availability:sa-video -->🟢⁠可⁠访问<!-- /availability:sa-video -->               |               <!-- availability-date:sa-video -->2026‑11‑28<!-- /availability-date:sa-video -->               |
 | [好好看](https://www.hhkan2.com/)            | 4K高清Netflix新剧（可访问需梯子）                                      | 🌟⁠🌟⁠🌟⁠🌟⁠🌟 |              <!-- availability:haohaokan -->🔴⁠无法⁠访问<!-- /availability:haohaokan -->             |              <!-- availability-date:haohaokan -->2026‑11‑28<!-- /availability-date:haohaokan -->              |
 | [蛋蛋魔法](https://ddmf.net)                  | 国内外热播剧，有福利伦理片（需梯子）                                         | 🌟⁠🌟⁠🌟⁠🌟⁠🌟 |                   <!-- availability:ddmf -->🟡⁠访问⁠受限<!-- /availability:ddmf -->                  |                   <!-- availability-date:ddmf -->2026‑11‑28<!-- /availability-date:ddmf -->                   |
-| [APP影院](https://www.appmovie.art)         | 国内外热播剧，纯净无广告                                               | 🌟⁠🌟⁠🌟⁠🌟⁠🌟 |               <!-- availability:appmovie -->🟢⁠可⁠访问<!-- /availability:appmovie -->               |               <!-- availability-date:appmovie -->2026‑11‑28<!-- /availability-date:appmovie -->               |
+| [APP影院](https://www.appmovie.art)         | 国内外热播剧，纯净无广告                                               | 🌟⁠🌟⁠🌟⁠🌟⁠🌟 |               <!-- availability:appmovie -->🟡⁠访问⁠受限<!-- /availability:appmovie -->              |               <!-- availability-date:appmovie -->2026‑11‑28<!-- /availability-date:appmovie -->               |
 | [Auete影视](https://www.aeete.com)          | 蓝光超清精品影视，发布页auete.pro                                      | 🌟⁠🌟⁠🌟⁠🌟⁠🌟 |            <!-- availability:auete-video -->🟢⁠可⁠访问<!-- /availability:auete-video -->            |            <!-- availability-date:auete-video -->2026‑11‑28<!-- /availability-date:auete-video -->            |
 | [电影人生](https://dyrs.tv)                   | 高清电影在线观看                                                   | 🌟⁠🌟⁠🌟⁠🌟⁠🌟 |                   <!-- availability:dyrs -->🟢⁠可⁠访问<!-- /availability:dyrs -->                   |                   <!-- availability-date:dyrs -->2026‑11‑28<!-- /availability-date:dyrs -->                   |
 | [奈飞工厂](https://www.netflixgc.com)         | 最新美剧，无广告（需梯子）                                              | 🌟⁠🌟⁠🌟⁠🌟⁠🌟 |              <!-- availability:netflixgc -->🟡⁠访问⁠受限<!-- /availability:netflixgc -->             |              <!-- availability-date:netflixgc -->2026‑11‑28<!-- /availability-date:netflixgc -->              |
@@ -238,12 +238,12 @@
 
 ### 字幕资源
 
-| 资源                                                                               | 简介              |      推荐指数      |                                       状态                                       |                                             检测时间                                            |
-| -------------------------------------------------------------------------------- | --------------- | :------------: | :----------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------: |
-| [字幕库](https://zimuku.org)                                                        | 字幕下载            | 🌟⁠🌟⁠🌟⁠🌟⁠🌟 |        <!-- availability:zimuku -->🔴⁠无法⁠访问<!-- /availability:zimuku -->       |        <!-- availability-date:zimuku -->2026‑11‑28<!-- /availability-date:zimuku -->        |
-| [射手网(伪)](https://assrt.net)                                                      | 字幕下载            | 🌟⁠🌟⁠🌟⁠🌟⁠🌟 |         <!-- availability:assrt -->🟢⁠可⁠访问<!-- /availability:assrt -->         |         <!-- availability-date:assrt -->2026‑11‑28<!-- /availability-date:assrt -->         |
-| [SubHD](https://subhd.tv)                                                        | 分享下载字幕平台        | 🌟⁠🌟⁠🌟⁠🌟⁠🌟 |         <!-- availability:subhd -->🟢⁠可⁠访问<!-- /availability:subhd -->         |         <!-- availability-date:subhd -->2026‑11‑28<!-- /availability-date:subhd -->         |
-| [Mimi](https://github.com/yuxino/mimi) ⭐ 990 \| 🐛 1 \| 🌐 Rust \| 📅 2026-11-27 | 开源免费，看生肉实时出双语字幕 |   🌟⁠🌟⁠🌟⁠🌟  | <!-- availability:github-com-66 -->🟢⁠可⁠访问<!-- /availability:github-com-66 --> | <!-- availability-date:github-com-66 -->2026‑11‑28<!-- /availability-date:github-com-66 --> |
+| 资源                                                                                 | 简介              |      推荐指数      |                                       状态                                       |                                             检测时间                                            |
+| ---------------------------------------------------------------------------------- | --------------- | :------------: | :----------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------: |
+| [字幕库](https://zimuku.org)                                                          | 字幕下载            | 🌟⁠🌟⁠🌟⁠🌟⁠🌟 |        <!-- availability:zimuku -->🔴⁠无法⁠访问<!-- /availability:zimuku -->       |        <!-- availability-date:zimuku -->2026‑11‑28<!-- /availability-date:zimuku -->        |
+| [射手网(伪)](https://assrt.net)                                                        | 字幕下载            | 🌟⁠🌟⁠🌟⁠🌟⁠🌟 |         <!-- availability:assrt -->🟢⁠可⁠访问<!-- /availability:assrt -->         |         <!-- availability-date:assrt -->2026‑11‑28<!-- /availability-date:assrt -->         |
+| [SubHD](https://subhd.tv)                                                          | 分享下载字幕平台        | 🌟⁠🌟⁠🌟⁠🌟⁠🌟 |         <!-- availability:subhd -->🟢⁠可⁠访问<!-- /availability:subhd -->         |         <!-- availability-date:subhd -->2026‑11‑28<!-- /availability-date:subhd -->         |
+| [Mimi](https://github.com/yuxino/mimi) ⭐ 1,004 \| 🐛 1 \| 🌐 Rust \| 📅 2026-11-27 | 开源免费，看生肉实时出双语字幕 |   🌟⁠🌟⁠🌟⁠🌟  | <!-- availability:github-com-66 -->🟢⁠可⁠访问<!-- /availability:github-com-66 --> | <!-- availability-date:github-com-66 -->2026‑11‑28<!-- /availability-date:github-com-66 --> |
 
 <p align="right"><a href="#精选资源">返回分类导航</a></p>
 
@@ -304,25 +304,25 @@
 
 | 资源                                                                                                          | 简介                                |  star数  |   仓库更新时间   |
 | ----------------------------------------------------------------------------------------------------------- | --------------------------------- | :-----: | :--------: |
-| [iptv](https://github.com/iptv-org/iptv) ⭐ 144,818 \| 🐛 17 \| 🌐 TypeScript \| 📅 2026-11-28               | 全球公开 IPTV 频道集合                    | 144,532 | 2026-11-23 |
-| [Kazumi](https://github.com/Predidit/Kazumi) ⭐ 44,313 \| 🐛 699 \| 🌐 Dart \| 📅 2026-11-26                 | 免费无广告的番剧采集与在线观看                   |  43,648 | 2026-11-22 |
-| [iptv-api](https://github.com/Guovin/iptv-api) ⭐ 26,328 \| 🐛 1 \| 🌐 Python \| 📅 2026-10-14               | IPTV 直播源自动采集筛选更新平台                |  26,254 | 2026-10-14 |
-| [Animeko](https://github.com/open-ani/animeko) ⭐ 22,122 \| 🐛 595 \| 🌐 Kotlin \| 📅 2026-11-23             | 一站式弹幕追番平台                         |  22,011 | 2026-11-22 |
-| [pansou](https://github.com/fish2018/pansou) ⭐ 15,403 \| 🐛 14 \| 🌐 Go \| 📅 2026-10-12                    | 高性能网盘资源搜索 API 服务                  |  15,338 | 2026-10-12 |
-| [FongMi TV](https://github.com/FongMi/TV) ⭐ 10,833 \| 🐛 4 \| 🌐 Java \| 📅 2026-11-27                      | 基于 CatVod 的开源 Android 影音应用        |  10,732 | 2026-11-22 |
-| [CloudSaver](https://github.com/jiangrui1994/CloudSaver) ⭐ 9,485 \| 🐛 51 \| 🌐 Vue \| 📅 2026-11-21        | 网盘资源搜索与转存工具                       |  9,475  | 2026-11-21 |
-| [zyfun](https://github.com/Hiram-Wong/zyfun) ⭐ 9,206 \| 🐛 31 \| 🌐 TypeScript \| 📅 2026-06-25             | 跨平台桌面端视频资源播放器                     |  9,181  | 2026-06-25 |
-| [Bangumi](https://github.com/czy0729/Bangumi) ⭐ 6,288 \| 🐛 28 \| 🌐 TypeScript \| 📅 2026-11-27            | 专门做 ACG 的类豆瓣追番客户端                 |  6,272  | 2026-11-23 |
-| [MoonTVPlus](https://github.com/mtvpls/MoonTVPlus) ⭐ 3,809 \| 🐛 131 \| 🌐 TypeScript \| 📅 2026-11-22      | MoonTV 增强版影视聚合播放器                 |  3,772  | 2026-11-22 |
+| [iptv](https://github.com/iptv-org/iptv) ⭐ 144,859 \| 🐛 70 \| 🌐 TypeScript \| 📅 2026-11-28               | 全球公开 IPTV 频道集合                    | 144,532 | 2026-11-23 |
+| [Kazumi](https://github.com/Predidit/Kazumi) ⭐ 44,463 \| 🐛 704 \| 🌐 Dart \| 📅 2026-11-26                 | 免费无广告的番剧采集与在线观看                   |  43,648 | 2026-11-22 |
+| [iptv-api](https://github.com/Guovin/iptv-api) ⭐ 26,340 \| 🐛 1 \| 🌐 Python \| 📅 2026-10-14               | IPTV 直播源自动采集筛选更新平台                |  26,254 | 2026-10-14 |
+| [Animeko](https://github.com/open-ani/animeko) ⭐ 22,146 \| 🐛 596 \| 🌐 Kotlin \| 📅 2026-11-23             | 一站式弹幕追番平台                         |  22,011 | 2026-11-22 |
+| [pansou](https://github.com/fish2018/pansou) ⭐ 15,408 \| 🐛 14 \| 🌐 Go \| 📅 2026-10-12                    | 高性能网盘资源搜索 API 服务                  |  15,338 | 2026-10-12 |
+| [FongMi TV](https://github.com/FongMi/TV) ⭐ 10,851 \| 🐛 3 \| 🌐 Java \| 📅 2026-11-27                      | 基于 CatVod 的开源 Android 影音应用        |  10,732 | 2026-11-22 |
+| [CloudSaver](https://github.com/jiangrui1994/CloudSaver) ⭐ 9,480 \| 🐛 51 \| 🌐 Vue \| 📅 2026-11-21        | 网盘资源搜索与转存工具                       |  9,475  | 2026-11-21 |
+| [zyfun](https://github.com/Hiram-Wong/zyfun) ⭐ 9,204 \| 🐛 31 \| 🌐 TypeScript \| 📅 2026-06-25             | 跨平台桌面端视频资源播放器                     |  9,181  | 2026-06-25 |
+| [Bangumi](https://github.com/czy0729/Bangumi) ⭐ 6,288 \| 🐛 28 \| 🌐 TypeScript \| 📅 2026-11-28            | 专门做 ACG 的类豆瓣追番客户端                 |  6,272  | 2026-11-23 |
+| [MoonTVPlus](https://github.com/mtvpls/MoonTVPlus) ⭐ 3,812 \| 🐛 128 \| 🌐 TypeScript \| 📅 2026-11-22      | MoonTV 增强版影视聚合播放器                 |  3,772  | 2026-11-22 |
 | [quark-auto-save](https://github.com/Cp0204/quark-auto-save) ⭐ 3,132 \| 🐛 12 \| 🌐 Python \| 📅 2026-07-09 | 夸克网盘自动签到转存整理工具                    |  3,122  | 2026-07-09 |
-| [SeleneTV](https://github.com/MoonTechLab/Selene) ⭐ 2,660 \| 🐛 9 \| 📅 2026-05-25                          | MoonTV v100/Helios 后端客户端          |  2,655  | 2026-05-25 |
+| [SeleneTV](https://github.com/MoonTechLab/Selene) ⭐ 2,658 \| 🐛 9 \| 📅 2026-05-25                          | MoonTV v100/Helios 后端客户端          |  2,655  | 2026-05-25 |
 | [WebHomeTV](https://github.com/fish2018/webhtv) ⭐ 1,960 \| 🐛 115 \| 🌐 Java \| 📅 2026-11-10               | 基于 FongMi/CatVod 二开的 Android 影音应用 |  1,937  | 2026-11-11 |
-| [WebHomeTV2](https://github.com/Silent1566/webhtv) ⭐ 856 \| 🐛 28 \| 🌐 Java \| 📅 2026-11-27               | 基于 WebHomeTV 二开，支持 TMDB 海报        |   837   | 2026-11-21 |
+| [WebHomeTV2](https://github.com/Silent1566/webhtv) ⭐ 856 \| 🐛 27 \| 🌐 Java \| 📅 2026-11-28               | 基于 WebHomeTV 二开，支持 TMDB 海报        |   837   | 2026-11-21 |
 | [CineFlow](https://github.com/incldue/CineFlow) ⭐ 574 \| 🐛 3 \| 🌐 JavaScript \| 📅 2026-11-22             | 解决无115网盘等点播观影问题                   |   573   | 2026-11-22 |
-| [nTv 直播软件](https://github.com/buhanzhe/NativeWasmTv) ⭐ 518 \| 🐛 8 \| 🌐 Java \| 📅 2026-11-27              | 横屏直播播放器                           |   502   | 2026-11-21 |
-| [修狗TV](https://github.com/qfw66/xiugou-tv) ⭐ 361 \| 🐛 13 \| 🌐 Dart \| 📅 2026-11-22                       | 兼容 TVBox 配置的 Windows 影视播放器        |   306   | 2026-11-22 |
+| [nTv 直播软件](https://github.com/buhanzhe/NativeWasmTv) ⭐ 520 \| 🐛 9 \| 🌐 Java \| 📅 2026-11-27              | 横屏直播播放器                           |   502   | 2026-11-21 |
+| [修狗TV](https://github.com/qfw66/xiugou-tv) ⭐ 365 \| 🐛 14 \| 🌐 Dart \| 📅 2026-11-22                       | 兼容 TVBox 配置的 Windows 影视播放器        |   306   | 2026-11-22 |
 | [sky-tv](https://github.com/sky22333/sky-tv) ⭐ 147 \| 🐛 1 \| 🌐 Dart \| 📅 2026-10-03                      | 现代化跨平台视频播放器空壳应用                   |   144   | 2026-10-03 |
-| [ProdClub](https://github.com/laoma528/ProdClub) ⭐ 97 \| 🐛 0 \| 🌐 Python \| 📅 2026-11-27                 | ChatGPT Plus/Pro国内代充值             |    95   | 2026-11-27 |
+| [ProdClub](https://github.com/laoma528/ProdClub) ⭐ 108 \| 🐛 0 \| 🌐 Python \| 📅 2026-11-27                | ChatGPT Plus/Pro国内代充值             |    95   | 2026-11-27 |
 
 <p align="right"><a href="#精选资源">返回分类导航</a></p>
 <!-- featured-resources:end -->
@@ -397,9 +397,9 @@
 
 | 我想要                | 从这里开始                                                                                                                                                        |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 推荐一个新资源            | [创建资源推荐](https://github.com/laoma528/awesome-zhuiju-free/issues/new?template=resource.yml) ⭐ 16,755 \| 🐛 21 \| 🌐 JavaScript \| 📅 2026-11-28               |
-| 报告失效、风险或评分变化       | [创建问题报告](https://github.com/laoma528/awesome-zhuiju-free/issues/new?template=broken-link.yml) ⭐ 16,755 \| 🐛 21 \| 🌐 JavaScript \| 📅 2026-11-28            |
-| 请求修改或移除收录          | [提交权利人请求](https://github.com/laoma528/awesome-zhuiju-free/issues/new?template=rights-holder-request.yml) ⭐ 16,755 \| 🐛 21 \| 🌐 JavaScript \| 📅 2026-11-28 |
+| 推荐一个新资源            | [创建资源推荐](https://github.com/laoma528/awesome-zhuiju-free/issues/new?template=resource.yml) ⭐ 16,874 \| 🐛 21 \| 🌐 JavaScript \| 📅 2026-11-28               |
+| 报告失效、风险或评分变化       | [创建问题报告](https://github.com/laoma528/awesome-zhuiju-free/issues/new?template=broken-link.yml) ⭐ 16,874 \| 🐛 21 \| 🌐 JavaScript \| 📅 2026-11-28            |
+| 请求修改或移除收录          | [提交权利人请求](https://github.com/laoma528/awesome-zhuiju-free/issues/new?template=rights-holder-request.yml) ⭐ 16,874 \| 🐛 21 \| 🌐 JavaScript \| 📅 2026-11-28 |
 | 直接维护结构化数据          | 阅读 [贡献指南](CONTRIBUTING.md) 与 [数据字段说明](resources/README.md)                                                                                                   |
 | 管理 Issue、候选资源和自动更新 | 阅读 [管理员手册](MAINTAINERS.md)                                                                                                                                   |
 
@@ -516,7 +516,7 @@
 
 本项目仅提供资源索引、体验记录与风险提示，不对第三方网站的合法性、可用性或安全性作保证。访问第三方网站前，请遵守所在地法律、内容许可和服务条款，并自行判断风险。
 
-如果你是权利人，认为某条收录不当，请通过 [权利人请求模板](https://github.com/laoma528/awesome-zhuiju-free/issues/new?template=rights-holder-request.yml) ⭐ 16,755 | 🐛 21 | 🌐 JavaScript | 📅 2026-11-28 联系。项目会公开记录请求与处理结果，但不会公开不必要的个人信息。
+如果你是权利人，认为某条收录不当，请通过 [权利人请求模板](https://github.com/laoma528/awesome-zhuiju-free/issues/new?template=rights-holder-request.yml) ⭐ 16,874 | 🐛 21 | 🌐 JavaScript | 📅 2026-11-28 联系。项目会公开记录请求与处理结果，但不会公开不必要的个人信息。
 
 ## 开源协议
 
@@ -526,6 +526,7 @@
 
 * [LINUX DO](https://linux.do) —— 新的理想型社区，技术爱好者的聚集地。
 * [ProdClub](https://prodclub.vip) —— ChatGPT Plus/Pro国内代充值，支付宝付款，最快 1 分钟到账。
+* [GPTplusSub](https://github.com/laoma528/GPTplusSub) ⭐ 256 | 🐛 0 | 🌐 Python | 📅 2026-11-28 —— 2027年最新 ChatGPT Plus/Pro会员国内充值教程
 
 ## 项目数据
 
@@ -547,7 +548,7 @@
 
 如果这个项目对你有帮助，欢迎给我们一个 ⭐ Star！
 
-**[查看资源](#精选资源)** · **[推荐资源](https://github.com/laoma528/awesome-zhuiju-free/issues/new?template=resource.yml) ⭐ 16,755 | 🐛 21 | 🌐 JavaScript | 📅 2026-11-28** · **[报告失效](https://github.com/laoma528/awesome-zhuiju-free/issues/new?template=broken-link.yml) ⭐ 16,755 | 🐛 21 | 🌐 JavaScript | 📅 2026-11-28**
+**[查看资源](#精选资源)** · **[推荐资源](https://github.com/laoma528/awesome-zhuiju-free/issues/new?template=resource.yml) ⭐ 16,874 | 🐛 21 | 🌐 JavaScript | 📅 2026-11-28** · **[报告失效](https://github.com/laoma528/awesome-zhuiju-free/issues/new?template=broken-link.yml) ⭐ 16,874 | 🐛 21 | 🌐 JavaScript | 📅 2026-11-28**
 
 Built with ❤️ by [laoma528](https://github.com/laoma528)
 
