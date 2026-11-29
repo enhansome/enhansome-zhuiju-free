@@ -8,7 +8,7 @@
             {
               "node_type": "item",
               "title": "Mimi",
-              "description": "开源免费，看生肉实时出双语字幕 🌟⁠🌟⁠🌟⁠🌟 🟢⁠可⁠访问 2026‑11‑28",
+              "description": "开源免费，看生肉实时出双语字幕 🌟⁠🌟⁠🌟⁠🌟 🟢⁠可⁠访问 2026‑11‑29",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -17,11 +17,11 @@
                 "id": 1308836501,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-27T11:58:16Z",
-                "open_issues": 1,
+                "last_commit": "2026-11-29T18:59:08Z",
+                "open_issues": 5,
                 "owner": "yuxino",
                 "repo": "Mimi",
-                "stars": 1004,
+                "stars": 1021,
                 "topics": [
                   "android",
                   "audio-capture",
@@ -65,11 +65,11 @@
                 "id": 157616880,
                 "language": "TypeScript",
                 "license": "Unlicense",
-                "last_commit": "2026-11-28T13:13:58Z",
-                "open_issues": 70,
+                "last_commit": "2026-11-29T03:25:40Z",
+                "open_issues": 45,
                 "owner": "iptv-org",
                 "repo": "iptv",
-                "stars": 144859,
+                "stars": 144937,
                 "topics": [
                   "iptv",
                   "m3u",
@@ -92,11 +92,11 @@
                 "id": 798049841,
                 "language": "Dart",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-26T04:38:30Z",
-                "open_issues": 704,
+                "last_commit": "2026-11-29T11:19:32Z",
+                "open_issues": 710,
                 "owner": "Predidit",
                 "repo": "Kazumi",
-                "stars": 44463,
+                "stars": 44627,
                 "topics": [
                   "android",
                   "cross-platform",
@@ -126,7 +126,7 @@
                 "open_issues": 1,
                 "owner": "Guovin",
                 "repo": "iptv-api",
-                "stars": 26340,
+                "stars": 26363,
                 "topics": [
                   "auto-update",
                   "awesome",
@@ -164,11 +164,11 @@
                 "id": 519845229,
                 "language": "Kotlin",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-23T23:53:36Z",
-                "open_issues": 596,
+                "last_commit": "2026-11-29T03:03:04Z",
+                "open_issues": 598,
                 "owner": "open-ani",
                 "repo": "animeko",
-                "stars": 22146,
+                "stars": 22192,
                 "topics": [
                   "android",
                   "ani",
@@ -209,7 +209,7 @@
                 "open_issues": 14,
                 "owner": "fish2018",
                 "repo": "pansou",
-                "stars": 15408,
+                "stars": 15420,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:10:48.262Z"
@@ -230,7 +230,7 @@
                 "open_issues": 3,
                 "owner": "FongMi",
                 "repo": "TV",
-                "stars": 10851,
+                "stars": 10870,
                 "topics": [
                   "ffmpeg",
                   "media3",
@@ -255,7 +255,7 @@
                 "open_issues": 51,
                 "owner": "jiangrui1994",
                 "repo": "CloudSaver",
-                "stars": 9480,
+                "stars": 9486,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:10:48.262Z"
@@ -276,7 +276,7 @@
                 "open_issues": 31,
                 "owner": "Hiram-Wong",
                 "repo": "zyfun",
-                "stars": 9204,
+                "stars": 9210,
                 "topics": [
                   "electron",
                   "tdesign",
@@ -299,11 +299,11 @@
                 "id": 185632238,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T11:26:29Z",
+                "last_commit": "2026-11-29T13:28:50Z",
                 "open_issues": 28,
                 "owner": "czy0729",
                 "repo": "Bangumi",
-                "stars": 6288,
+                "stars": 6289,
                 "topics": [
                   "android",
                   "android-app",
@@ -336,7 +336,7 @@
                 "open_issues": 128,
                 "owner": "mtvpls",
                 "repo": "MoonTVPlus",
-                "stars": 3812,
+                "stars": 3822,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:10:48.262Z"
@@ -357,7 +357,7 @@
                 "open_issues": 12,
                 "owner": "Cp0204",
                 "repo": "quark-auto-save",
-                "stars": 3132,
+                "stars": 3136,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:10:48.262Z"
@@ -378,7 +378,7 @@
                 "open_issues": 9,
                 "owner": "MoonTechLab",
                 "repo": "Selene",
-                "stars": 2658,
+                "stars": 2667,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:10:48.262Z"
@@ -399,7 +399,7 @@
                 "open_issues": 115,
                 "owner": "webhtv",
                 "repo": "webhtv",
-                "stars": 1960,
+                "stars": 1968,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:10:48.262Z"
@@ -416,11 +416,11 @@
                 "id": 1246496175,
                 "language": "Java",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T15:17:38Z",
-                "open_issues": 27,
+                "last_commit": "2026-11-29T14:22:08Z",
+                "open_issues": 26,
                 "owner": "Silent1566",
                 "repo": "webhtv",
-                "stars": 856,
+                "stars": 858,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:10:48.262Z"
@@ -441,7 +441,7 @@
                 "open_issues": 3,
                 "owner": "incldue",
                 "repo": "CineFlow",
-                "stars": 574,
+                "stars": 576,
                 "topics": [
                   "cineflow",
                   "desktop-app",
@@ -468,10 +468,10 @@
                 "language": "Java",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-27T01:03:42Z",
-                "open_issues": 9,
+                "open_issues": 11,
                 "owner": "buhanzhe",
                 "repo": "NativeWasmTv",
-                "stars": 520,
+                "stars": 523,
                 "topics": []
               },
               "first_seen": "2026-10-23T20:39:31.112Z"
@@ -489,10 +489,10 @@
                 "language": "Dart",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-22T15:08:52Z",
-                "open_issues": 14,
+                "open_issues": 15,
                 "owner": "qfw66",
                 "repo": "xiugou-tv",
-                "stars": 365,
+                "stars": 376,
                 "topics": []
               },
               "first_seen": "2026-10-31T20:41:08.591Z"
@@ -513,7 +513,7 @@
                 "open_issues": 1,
                 "owner": "sky22333",
                 "repo": "sky-tv",
-                "stars": 147,
+                "stars": 148,
                 "topics": [
                   "iptv",
                   "iptv-player",
@@ -538,11 +538,11 @@
                 "id": 1457140623,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-27T05:04:37Z",
+                "last_commit": "2026-11-29T06:07:08Z",
                 "open_issues": 0,
                 "owner": "laoma528",
                 "repo": "ProdClub",
-                "stars": 108,
+                "stars": 122,
                 "topics": [
                   "alipay",
                   "chatgpt-plus",
@@ -576,11 +576,11 @@
             "id": 1260652867,
             "language": "JavaScript",
             "license": "CC-BY-4.0",
-            "last_commit": "2026-11-28T12:42:57Z",
+            "last_commit": "2026-11-29T14:01:53Z",
             "open_issues": 21,
             "owner": "laoma528",
             "repo": "awesome-zhuiju-free",
-            "stars": 16874,
+            "stars": 16984,
             "topics": [
               "awesome-list",
               "bt-search",
@@ -614,11 +614,11 @@
             "id": 1260652867,
             "language": "JavaScript",
             "license": "CC-BY-4.0",
-            "last_commit": "2026-11-28T12:42:57Z",
+            "last_commit": "2026-11-29T14:01:53Z",
             "open_issues": 21,
             "owner": "laoma528",
             "repo": "awesome-zhuiju-free",
-            "stars": 16874,
+            "stars": 16984,
             "topics": [
               "awesome-list",
               "bt-search",
@@ -652,11 +652,11 @@
             "id": 1260652867,
             "language": "JavaScript",
             "license": "CC-BY-4.0",
-            "last_commit": "2026-11-28T12:42:57Z",
+            "last_commit": "2026-11-29T14:01:53Z",
             "open_issues": 21,
             "owner": "laoma528",
             "repo": "awesome-zhuiju-free",
-            "stars": 16874,
+            "stars": 16984,
             "topics": [
               "awesome-list",
               "bt-search",
@@ -683,7 +683,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:57:42.053Z",
+    "last_updated": "2026-11-29T23:20:18.845Z",
     "original_repository_info": {
       "archived": false,
       "description": "免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关开源项目。开源，社区共同维护。",
@@ -691,11 +691,11 @@
       "id": 1260652867,
       "language": "JavaScript",
       "license": "CC-BY-4.0",
-      "last_commit": "2026-11-28T12:42:57Z",
+      "last_commit": "2026-11-29T14:01:53Z",
       "open_issues": 21,
       "owner": "laoma528",
       "repo": "awesome-zhuiju-free",
-      "stars": 16874,
+      "stars": 16984,
       "topics": [
         "awesome-list",
         "bt-search",
@@ -715,7 +715,7 @@
         "tvbox-config"
       ]
     },
-    "original_repository_sha": "f832ec7d8b95a5344d7564f58b8980126bf4200e",
+    "original_repository_sha": "fd68360d075c7e973145e6abe1734ae74e181e00",
     "enhanced_repository": "enhansome/enhansome-zhuiju-free",
     "enhanced_repository_description": null,
     "title": "Awesome Zhuiju Free with stars"
