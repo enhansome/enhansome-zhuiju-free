@@ -8,7 +8,7 @@
             {
               "node_type": "item",
               "title": "Mimi",
-              "description": "开源免费，看生肉实时出双语字幕 🌟⁠🌟⁠🌟⁠🌟 🟢⁠可⁠访问 2026‑11‑29",
+              "description": "开源免费，看生肉实时出双语字幕 🌟⁠🌟⁠🌟⁠🌟 🟢⁠可⁠访问 2026‑12‑01",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -17,11 +17,11 @@
                 "id": 1308836501,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-29T18:59:08Z",
-                "open_issues": 5,
+                "last_commit": "2026-12-01T05:10:27Z",
+                "open_issues": 0,
                 "owner": "yuxino",
                 "repo": "Mimi",
-                "stars": 1021,
+                "stars": 1044,
                 "topics": [
                   "android",
                   "audio-capture",
@@ -56,7 +56,7 @@
             {
               "node_type": "item",
               "title": "iptv",
-              "description": "全球公开 IPTV 频道集合 144,532 2026-11-23",
+              "description": "全球公开 IPTV 频道集合 144,937 2026-11-29",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -65,11 +65,11 @@
                 "id": 157616880,
                 "language": "TypeScript",
                 "license": "Unlicense",
-                "last_commit": "2026-11-29T03:25:40Z",
-                "open_issues": 45,
+                "last_commit": "2026-12-01T00:14:51Z",
+                "open_issues": 29,
                 "owner": "iptv-org",
                 "repo": "iptv",
-                "stars": 144937,
+                "stars": 144997,
                 "topics": [
                   "iptv",
                   "m3u",
@@ -83,7 +83,7 @@
             {
               "node_type": "item",
               "title": "Kazumi",
-              "description": "免费无广告的番剧采集与在线观看 43,648 2026-11-22",
+              "description": "免费无广告的番剧采集与在线观看 44,632 2026-11-29",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -93,10 +93,10 @@
                 "language": "Dart",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-29T11:19:32Z",
-                "open_issues": 710,
+                "open_issues": 712,
                 "owner": "Predidit",
                 "repo": "Kazumi",
-                "stars": 44627,
+                "stars": 44851,
                 "topics": [
                   "android",
                   "cross-platform",
@@ -113,7 +113,7 @@
             {
               "node_type": "item",
               "title": "iptv-api",
-              "description": "IPTV 直播源自动采集筛选更新平台 26,254 2026-10-14",
+              "description": "IPTV 直播源自动采集筛选更新平台 26,363 2026-10-14",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -126,7 +126,7 @@
                 "open_issues": 1,
                 "owner": "Guovin",
                 "repo": "iptv-api",
-                "stars": 26363,
+                "stars": 26387,
                 "topics": [
                   "auto-update",
                   "awesome",
@@ -155,7 +155,7 @@
             {
               "node_type": "item",
               "title": "Animeko",
-              "description": "一站式弹幕追番平台 22,011 2026-11-22",
+              "description": "一站式弹幕追番平台 22,193 2026-11-29",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -165,10 +165,10 @@
                 "language": "Kotlin",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-29T03:03:04Z",
-                "open_issues": 598,
+                "open_issues": 602,
                 "owner": "open-ani",
                 "repo": "animeko",
-                "stars": 22192,
+                "stars": 22243,
                 "topics": [
                   "android",
                   "ani",
@@ -196,7 +196,7 @@
             {
               "node_type": "item",
               "title": "pansou",
-              "description": "高性能网盘资源搜索 API 服务 15,338 2026-10-12",
+              "description": "高性能网盘资源搜索 API 服务 15,420 2026-10-12",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -209,7 +209,7 @@
                 "open_issues": 14,
                 "owner": "fish2018",
                 "repo": "pansou",
-                "stars": 15420,
+                "stars": 15431,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:10:48.262Z"
@@ -217,7 +217,7 @@
             {
               "node_type": "item",
               "title": "FongMi TV",
-              "description": "基于 CatVod 的开源 Android 影音应用 10,732 2026-11-22",
+              "description": "基于 CatVod 的开源 Android 影音应用 10,870 2026-11-27",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -230,7 +230,7 @@
                 "open_issues": 3,
                 "owner": "FongMi",
                 "repo": "TV",
-                "stars": 10870,
+                "stars": 10900,
                 "topics": [
                   "ffmpeg",
                   "media3",
@@ -242,7 +242,7 @@
             {
               "node_type": "item",
               "title": "CloudSaver",
-              "description": "网盘资源搜索与转存工具 9,475 2026-11-21",
+              "description": "网盘资源搜索与转存工具 9,487 2026-11-21",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -255,7 +255,7 @@
                 "open_issues": 51,
                 "owner": "jiangrui1994",
                 "repo": "CloudSaver",
-                "stars": 9486,
+                "stars": 9489,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:10:48.262Z"
@@ -263,7 +263,7 @@
             {
               "node_type": "item",
               "title": "zyfun",
-              "description": "跨平台桌面端视频资源播放器 9,181 2026-06-25",
+              "description": "跨平台桌面端视频资源播放器 9,211 2026-06-25",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -276,7 +276,7 @@
                 "open_issues": 31,
                 "owner": "Hiram-Wong",
                 "repo": "zyfun",
-                "stars": 9210,
+                "stars": 9213,
                 "topics": [
                   "electron",
                   "tdesign",
@@ -290,7 +290,7 @@
             {
               "node_type": "item",
               "title": "Bangumi",
-              "description": "专门做 ACG 的类豆瓣追番客户端 6,272 2026-11-23",
+              "description": "专门做 ACG 的类豆瓣追番客户端 6,289 2026-11-29",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -299,11 +299,11 @@
                 "id": 185632238,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T13:28:50Z",
+                "last_commit": "2026-11-30T13:00:46Z",
                 "open_issues": 28,
                 "owner": "czy0729",
                 "repo": "Bangumi",
-                "stars": 6289,
+                "stars": 6294,
                 "topics": [
                   "android",
                   "android-app",
@@ -323,7 +323,7 @@
             {
               "node_type": "item",
               "title": "MoonTVPlus",
-              "description": "MoonTV 增强版影视聚合播放器 3,772 2026-11-22",
+              "description": "MoonTV 增强版影视聚合播放器 3,822 2026-11-22",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -333,10 +333,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-22T12:57:23Z",
-                "open_issues": 128,
+                "open_issues": 129,
                 "owner": "mtvpls",
                 "repo": "MoonTVPlus",
-                "stars": 3822,
+                "stars": 3829,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:10:48.262Z"
@@ -344,7 +344,7 @@
             {
               "node_type": "item",
               "title": "quark-auto-save",
-              "description": "夸克网盘自动签到转存整理工具 3,122 2026-07-09",
+              "description": "夸克网盘自动签到转存整理工具 3,136 2026-07-09",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -357,7 +357,7 @@
                 "open_issues": 12,
                 "owner": "Cp0204",
                 "repo": "quark-auto-save",
-                "stars": 3136,
+                "stars": 3140,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:10:48.262Z"
@@ -365,7 +365,7 @@
             {
               "node_type": "item",
               "title": "SeleneTV",
-              "description": "MoonTV v100/Helios 后端客户端 2,655 2026-05-25",
+              "description": "MoonTV v100/Helios 后端客户端 2,667 2026-05-25",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -386,7 +386,7 @@
             {
               "node_type": "item",
               "title": "WebHomeTV",
-              "description": "基于 FongMi/CatVod 二开的 Android 影音应用 1,937 2026-11-11",
+              "description": "基于 FongMi/CatVod 二开的 Android 影音应用 1,968 2026-11-11",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -395,11 +395,11 @@
                 "id": 1246418196,
                 "language": "Java",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-10T16:14:30Z",
+                "last_commit": "2026-12-01T02:53:48Z",
                 "open_issues": 115,
                 "owner": "webhtv",
                 "repo": "webhtv",
-                "stars": 1968,
+                "stars": 1978,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:10:48.262Z"
@@ -407,7 +407,7 @@
             {
               "node_type": "item",
               "title": "WebHomeTV2",
-              "description": "基于 WebHomeTV 二开，支持 TMDB 海报 837 2026-11-21",
+              "description": "基于 WebHomeTV 二开，支持 TMDB 海报 858 2026-11-29",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -416,11 +416,11 @@
                 "id": 1246496175,
                 "language": "Java",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T14:22:08Z",
-                "open_issues": 26,
+                "last_commit": "2026-12-01T01:50:05Z",
+                "open_issues": 27,
                 "owner": "Silent1566",
                 "repo": "webhtv",
-                "stars": 858,
+                "stars": 861,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:10:48.262Z"
@@ -428,7 +428,7 @@
             {
               "node_type": "item",
               "title": "CineFlow",
-              "description": "解决无115网盘等点播观影问题 573 2026-11-22",
+              "description": "解决无115网盘等点播观影问题 576 2026-11-22",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -441,7 +441,7 @@
                 "open_issues": 3,
                 "owner": "incldue",
                 "repo": "CineFlow",
-                "stars": 576,
+                "stars": 581,
                 "topics": [
                   "cineflow",
                   "desktop-app",
@@ -458,7 +458,7 @@
             {
               "node_type": "item",
               "title": "nTv 直播软件",
-              "description": "横屏直播播放器 502 2026-11-21",
+              "description": "横屏直播播放器 523 2026-11-27",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -471,7 +471,7 @@
                 "open_issues": 11,
                 "owner": "buhanzhe",
                 "repo": "NativeWasmTv",
-                "stars": 523,
+                "stars": 528,
                 "topics": []
               },
               "first_seen": "2026-10-23T20:39:31.112Z"
@@ -479,7 +479,7 @@
             {
               "node_type": "item",
               "title": "修狗TV",
-              "description": "兼容 TVBox 配置的 Windows 影视播放器 306 2026-11-22",
+              "description": "兼容 TVBox 配置的 Windows 影视播放器 376 2026-11-30",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -488,11 +488,11 @@
                 "id": 1424757599,
                 "language": "Dart",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-22T15:08:52Z",
-                "open_issues": 15,
+                "last_commit": "2026-11-30T00:05:28Z",
+                "open_issues": 16,
                 "owner": "qfw66",
                 "repo": "xiugou-tv",
-                "stars": 376,
+                "stars": 388,
                 "topics": []
               },
               "first_seen": "2026-10-31T20:41:08.591Z"
@@ -500,7 +500,7 @@
             {
               "node_type": "item",
               "title": "sky-tv",
-              "description": "现代化跨平台视频播放器空壳应用 144 2026-10-03",
+              "description": "现代化跨平台视频播放器空壳应用 148 2026-10-03",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -529,7 +529,7 @@
             {
               "node_type": "item",
               "title": "ProdClub",
-              "description": "ChatGPT Plus/Pro国内代充值 95 2026-11-27",
+              "description": "ChatGPT Plus/Pro国内代充值 123 2026-11-30",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -538,11 +538,11 @@
                 "id": 1457140623,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-29T06:07:08Z",
+                "last_commit": "2026-12-01T07:24:56Z",
                 "open_issues": 0,
                 "owner": "laoma528",
                 "repo": "ProdClub",
-                "stars": 122,
+                "stars": 135,
                 "topics": [
                   "alipay",
                   "chatgpt-plus",
@@ -576,11 +576,11 @@
             "id": 1260652867,
             "language": "JavaScript",
             "license": "CC-BY-4.0",
-            "last_commit": "2026-11-29T14:01:53Z",
+            "last_commit": "2026-12-01T01:27:01Z",
             "open_issues": 21,
             "owner": "laoma528",
             "repo": "awesome-zhuiju-free",
-            "stars": 16984,
+            "stars": 17097,
             "topics": [
               "awesome-list",
               "bt-search",
@@ -614,11 +614,11 @@
             "id": 1260652867,
             "language": "JavaScript",
             "license": "CC-BY-4.0",
-            "last_commit": "2026-11-29T14:01:53Z",
+            "last_commit": "2026-12-01T01:27:01Z",
             "open_issues": 21,
             "owner": "laoma528",
             "repo": "awesome-zhuiju-free",
-            "stars": 16984,
+            "stars": 17097,
             "topics": [
               "awesome-list",
               "bt-search",
@@ -652,11 +652,11 @@
             "id": 1260652867,
             "language": "JavaScript",
             "license": "CC-BY-4.0",
-            "last_commit": "2026-11-29T14:01:53Z",
+            "last_commit": "2026-12-01T01:27:01Z",
             "open_issues": 21,
             "owner": "laoma528",
             "repo": "awesome-zhuiju-free",
-            "stars": 16984,
+            "stars": 17097,
             "topics": [
               "awesome-list",
               "bt-search",
@@ -683,7 +683,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:20:18.845Z",
+    "last_updated": "2026-12-01T07:55:05.502Z",
     "original_repository_info": {
       "archived": false,
       "description": "免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关开源项目。开源，社区共同维护。",
@@ -691,11 +691,11 @@
       "id": 1260652867,
       "language": "JavaScript",
       "license": "CC-BY-4.0",
-      "last_commit": "2026-11-29T14:01:53Z",
+      "last_commit": "2026-12-01T01:27:01Z",
       "open_issues": 21,
       "owner": "laoma528",
       "repo": "awesome-zhuiju-free",
-      "stars": 16984,
+      "stars": 17097,
       "topics": [
         "awesome-list",
         "bt-search",
@@ -715,7 +715,7 @@
         "tvbox-config"
       ]
     },
-    "original_repository_sha": "fd68360d075c7e973145e6abe1734ae74e181e00",
+    "original_repository_sha": "44402437e2b77e7d2c3797374f423905269a082e",
     "enhanced_repository": "enhansome/enhansome-zhuiju-free",
     "enhanced_repository_description": null,
     "title": "Awesome Zhuiju Free with stars"
